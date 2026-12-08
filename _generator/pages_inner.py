@@ -38,7 +38,7 @@ def service_page(s):
     extra=uc_decoder() if s['slug']=='custom-docks' else (fernandina() if s['slug']=='decks-stairs-railings' else '')
     gallery='' if s['slug']=='decks-stairs-railings' else f'<section class="sec gal-s"><div class="wrap">{sec_h("From the project log",s["name"]+" we have built")}{strip(s["alt_photos"])}</div></section>'
     areas=', '.join(a['name'] for a in AREAS)
-    body=f'''{phero('Channel marker '+s['n'].lstrip('0')+' · '+s['short'], s['name']+'<span class="h-sub"> in Jacksonville &amp; Northeast Florida</span>', s['lead'], s['photo'], 'WPT · '+s['name'].upper(), [(n,u or 'index.html') for n,u in trail])}
+    body=f'''{phero('Channel marker '+s['n'].lstrip('0')+' · '+s['short'], s['name']+'<span class="h-sub"> in Jacksonville &amp; Northeast Florida</span>', s['lead'], s.get('hero',s['photo']), 'WPT · '+s['name'].upper(), [(n,u or 'index.html') for n,u in trail])}
 <section class="sec svc-body"><div class="wrap svc-grid"><div class="svc-main">{sec_h('On the plan','What the work includes')}<ul class="inc" data-r>{inc}</ul>
 <div class="uses" data-r><h3>Common reasons owners call</h3><ul class="chips">{uses}</ul></div>{gl}</div>
 <aside class="svc-card" data-r><p class="mono">PLAN SHEET</p><h3>{s['name']}</h3><p>Serving {areas}, and projects elsewhere in Florida by conversation.</p><a class="btn call" href="tel:{TEL}">{ic("phone")} {PHONE}</a><a class="btn brass" href="contact.html?p={s['slug']}#planner">Plan this project</a><p class="fine">Mon–Sat 8 AM–6 PM</p></aside></div></section>
@@ -48,7 +48,7 @@ def service_page(s):
     title=f'{s["name"]} in Jacksonville, FL | Elite Marine Construction of NEFL'
     desc=f'{s["name"]} in Jacksonville, the Beaches, Ponte Vedra and St. Augustine by Elite Marine Construction of NEFL. Call (904) 903-6809 to plan yours.'
     svc_ld={'@type':'Service','name':s['name'],'serviceType':s['name'],'description':s['lead'],'provider':{'@id':BASE+'#business'},'areaServed':[{'@type':'City','name':a['name']} for a in AREAS],'url':BASE+path}
-    return path, page(path,title,desc,body,cur='services.html',lds=[svc_ld,faq_ld(s['faqs'])],og=s['photo'],trail=trail)
+    return path, page(path,title,desc,body,cur='services.html',lds=[svc_ld,faq_ld(s['faqs'])],og=s.get('hero',s['photo']),trail=trail)
 
 def services_hub():
     trail=[('Home',''),('Services','services.html')]
@@ -143,7 +143,7 @@ def faq_page():
 def contact_page():
     trail=[('Home',''),('Contact','contact.html')]
     soc=''.join(f'<a class="soc-l" href="{u}" target="_blank" rel="noopener">{ICON[i]}<span>{n}</span></a>' for n,u,i in SOCIAL)
-    body=f'''{phero('Hail the dock','Contact Elite Marine','Tell us about your property and the work you have in mind. Call William directly, or sketch the project below and the planner will write the email for you.','redroof','WPT · CONTACT',[('Home','index.html'),('Contact','contact.html')])}
+    body=f'''{phero('Hail the dock','Contact Elite Marine','Tell us about your property and the work you have in mind. Call William directly, or sketch the project below and the planner will write the email for you.','dock-bh','WPT · CONTACT',[('Home','index.html'),('Contact','contact.html')])}
 <section class="sec contact"><div class="wrap ct-grid">
 <div class="ct-card" data-r><p class="mono">CALL THE OWNER</p><a class="big-phone" href="tel:{TEL}">{PHONE}</a><p>William Hoover, Owner</p><a class="btn call" href="tel:{TEL}">{ic("phone")} Call now</a></div>
 <div class="ct-card" data-r><p class="mono">EMAIL</p><a class="big-mail" href="mailto:{EMAIL}">{EMAIL}</a><p>Include the property address, waterfront photos and vessel details.</p><a class="btn ghost" href="mailto:{EMAIL}">{ic("mail")} Write an email</a></div>
@@ -151,7 +151,7 @@ def contact_page():
 <div class="ct-card" data-r><p class="mono">FIND US ONLINE</p><div class="soc-list">{soc}</div></div></div></section>
 {planner()}
 {faq_block([FAQ[5],FAQ[3],FAQ[14]],'Before you call','What happens next')}'''
-    return 'contact.html', page('contact.html','Contact Elite Marine | Dock Builder in Jacksonville Beach, FL | (904) 903-6809','Call William Hoover at (904) 903-6809 or email info@elitemarineofnefl.com. Elite Marine Construction of NEFL is open Monday to Saturday, 8 AM to 6 PM, in Jacksonville Beach.',body,cur='contact.html',lds=[faq_ld([FAQ[5],FAQ[3],FAQ[14]]),{'@type':'ContactPage','url':BASE+'contact.html'}],og='redroof',trail=trail)
+    return 'contact.html', page('contact.html','Contact Elite Marine | Dock Builder in Jacksonville Beach, FL | (904) 903-6809','Call William Hoover at (904) 903-6809 or email info@elitemarineofnefl.com. Elite Marine Construction of NEFL is open Monday to Saturday, 8 AM to 6 PM, in Jacksonville Beach.',body,cur='contact.html',lds=[faq_ld([FAQ[5],FAQ[3],FAQ[14]]),{'@type':'ContactPage','url':BASE+'contact.html'}],og='dock-bh',trail=trail)
 
 def page404():
     body=f'''<section class="lost"><div class="chart-bg" aria-hidden="true"></div><div class="wrap lost-in">{mark_svg(160,"lost-mk")}<p class="mono">ERR 404 · POSITION UNKNOWN</p><h1>Uncharted waters.</h1><p class="lead">This page isn't on the chart. Let's get you back to port.</p><div class="ctas"><a class="btn brass xl" href="/elitemarinedemo1/index.html">Return to port</a><a class="btn call xl" href="tel:{TEL}">{ic("phone")} {PHONE}</a></div></div></section>'''

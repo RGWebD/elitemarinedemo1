@@ -30,7 +30,7 @@ SERVICES=[
         ('What treatment is used for wood in Northeast Florida salt water?','When treated wood is used, we specify CCA treated lumber matched to the component and its exposure. Wood exposed to Florida salt or brackish water generally requires an AWPA UC5C rating for marine use.'),
         ('Can you replace a dock that was built poorly?','Yes. We remove failing docks and rebuild them. One customer wrote that William removed a poorly built dock and documented the issues behind it before building their new one.')],
   guide='planning-a-custom-dock', reviews=['NeeCee Lee','Rmartycall Cal']),
- dict(slug='boathouses',n='02',name='Boathouses',short='Boathouses',mk='r',photo='redroof',alt_photos=['lakefront-bh','covered-lift','finished-roof','roof-framing','aerial'],
+ dict(slug='boathouses',n='02',name='Boathouses',short='Boathouses',mk='r',photo='redroof',hero='hero-dusk',alt_photos=['lakefront-bh','covered-lift','finished-roof','roof-framing','aerial'],
   tag='Covered boathouses that add protection, function and a finished gathering place to your waterfront.',
   lead='A custom boathouse adds protection, function and a finished gathering place to your waterfront. Elite Marine builds custom boathouses planned around the property, dock layout, vessel needs and the way each family uses the water.',
   includes=['Custom boathouse design and construction','Roof and structural planning','Timber roof framing and marine carpentry','Metal roof, fascia and finish work','Dock and lift integration','Access, utility and use planning','Upper decks and gathering space'],
@@ -218,4 +218,4 @@ FAQ=[('What does Elite Marine Construction of NEFL build?','Custom docks, seawal
 
 # gallery groups
 CATS=[('all','All'),('docks','Docks'),('boathouse','Boathouses'),('lifts','Lifts & gangways'),('shoreline','Shoreline'),('decks','Decks & stairs'),('inprogress','In progress')]
-WAYPOINTS=[('hero-dusk',' 18'),('redroof','042'),('covered-lift','096'),('lakefront-bh','135'),('gangway','204'),('dock-bh','251'),('lake-dock','317')]
+WAYPOINTS=[('hero-dusk',' 18'),('covered-lift','096'),('lakefront-bh','135'),('gangway','204'),('dock-bh','251'),('lake-dock','317')]
