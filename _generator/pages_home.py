@@ -56,5 +56,5 @@ def home():
 {faq_block(FAQ[:5],'Questions on deck','Quick answers before you call')}
 {cta_band('Ready to improve your waterfront?','Tell William about your property and the work you have in mind. Planning starts with the shoreline, the vessel and the way you want to use the water.')}'''
     title='Dock Builder in Jacksonville, FL | Custom Docks & Boathouses | Elite Marine'
-    desc='Elite Marine Construction of NEFL builds custom docks, boathouses, seawalls, bulkheads and boat and jet ski lifts in Jacksonville, the Beaches, Ponte Vedra and St. Augustine. Call (904) 903-6809.'
+    desc='Custom docks, boathouses, seawalls, bulkheads and boat lifts in Jacksonville, the Beaches, Ponte Vedra and St. Augustine. Elite Marine: (904) 903-6809.'
     return page('index.html',title,desc,body,cur='',home=True,lds=[faq_ld(FAQ[:5])])

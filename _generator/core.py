@@ -117,8 +117,17 @@ def crumbs_ld(trail):
 def ld(*objs):
     return '<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org','@graph':list(objs)},ensure_ascii=False)+'</script>'
 
+def short_desc(d, n=160):
+    if len(d)<=n: return d
+    for suf in (' Call (904) 903-6809.',):
+        if d.endswith(suf) and len(d)-len(suf)<=n: return d[:-len(suf)]
+    if d.endswith(' Call (904) 903-6809.'): d=d[:-len(' Call (904) 903-6809.')]
+    cut=d[:n]; i=cut.rfind('. ')
+    if i>90: return cut[:i+1]
+    i=cut.rfind(', '); return cut[:i]+'.'
 def page(path, title, desc, body, cur='', lds=(), og='hero-dusk', trail=None, home=False, speak=True):
     canon=BASE+('' if path=='index.html' else path)
+    desc=short_desc(desc)
     webpage={'@type':'WebPage','@id':canon+'#webpage','url':canon,'name':title,'description':desc,'isPartOf':{'@type':'WebSite','@id':BASE+'#website','name':NAME,'url':BASE},'about':{'@id':BASE+'#business'}}
     if speak: webpage['speakable']={'@type':'SpeakableSpecification','cssSelector':['.speak','h1']}
     objs=[webpage,biz_ld(home)]+list(lds)

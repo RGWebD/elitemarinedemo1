@@ -1,3 +1,4 @@
+AREA_HERO={'jacksonville':'structure','jacksonville-beach':'under-lifts','atlantic-neptune-beach':'house-deck','ponte-vedra-nocatee':'finished-roof','st-augustine-st-johns-county':'bh-framing'}
 # -*- coding: utf-8 -*-
 from core import *
 from planner import planner
@@ -19,7 +20,7 @@ def uc_decoder():
 <div class="mat rec"><p class="kick"><span class="kdot"></span>Recommended composite</p><h3>WearDeck FRP composite</h3><p>WearDeck by Owens Corning is our primary source for FRP composite lumber. Fiberglass reinforces its HDPE material, and it contains no wood, resisting rot, rust, moisture and outdoor exposure.</p><ul class="wd">{wd}</ul></div></div>
 <p class="fine" data-r>Retention numbers vary by preservative, wood species, product and end use, so the AWPA Use Category is the clearer starting point. Final material selection follows manufacturer specifications, project design, permitting requirements and site conditions.</p></div></section>'''
 def fernandina():
-    keys=['fb-0400','fb-0403','fb-0405','fb-0407','fb-0408','fb-0419']
+    keys=['fb-0400','fb-0403','fb-0405','fb-0407','fb-0408']
     st=['st-framing','st-progress','st-railing','st-complete']
     steps=''.join(f'<li>{img(k,"", "(max-width:700px) 50vw, 25vw")}<span class="mono">0{i+1}</span><b>{esc(PH[k]["cap"])}</b></li>' for i,k in enumerate(st))
     return f'''<section class="sec proj"><div class="wrap">{sec_h('Current project · Fernandina Beach','Decks, stairs and railings across several levels','Follow the work from upper deck framing to decking, custom stairs and white railings.')}
@@ -45,7 +46,7 @@ def service_page(s):
 <section class="sec sibs"><div class="wrap">{sec_h('Other channel markers','More waterfront work')}<div class="mk-grid four">{sib}</div></div></section>
 {cta_band('Planning '+s['short'].lower()+'?','Send the property address, a few waterfront photos and what you have in mind. William will talk it through with you.')}'''
     title=f'{s["name"]} in Jacksonville, FL | Elite Marine Construction of NEFL'
-    desc=f'{s["tag"]} Elite Marine builds {s["name"].lower()} for Jacksonville, the Beaches, Ponte Vedra and St. Augustine. Call (904) 903-6809.'
+    desc=f'{s["name"]} in Jacksonville, the Beaches, Ponte Vedra and St. Augustine by Elite Marine Construction of NEFL. Call (904) 903-6809 to plan yours.'
     svc_ld={'@type':'Service','name':s['name'],'serviceType':s['name'],'description':s['lead'],'provider':{'@id':BASE+'#business'},'areaServed':[{'@type':'City','name':a['name']} for a in AREAS],'url':BASE+path}
     return path, page(path,title,desc,body,cur='services.html',lds=[svc_ld,faq_ld(s['faqs'])],og=s['photo'],trail=trail)
 
@@ -82,7 +83,7 @@ def area_page(a):
     water=''.join(f'<li>{esc(w)}</li>' for w in a['water'])
     others=''.join(f'<a href="areas/{o["slug"]}.html">{esc(o["name"])}</a>' for o in AREAS if o['slug']!=a['slug'])
     ph=''.join(f'<figure class="ap" data-r>{img(k,"","(max-width:700px) 100vw, 40vw")}<figcaption>{esc(PH[k]["cap"])}</figcaption></figure>' for k in a['photos'])
-    body=f'''{phero(a['county']+' · Port of call', 'Dock builder in '+esc(a['name']).replace('&amp;','&amp;'), a['h']+' Custom docks, boathouses, seawalls, bulkheads and boat and jet ski lifts, planned around the property, the shoreline and your vessel.', a['photos'][0], 'WPT · '+a['name'].upper(), [(n,u or 'index.html') for n,u in trail])}
+    body=f'''{phero(a['county']+' · Port of call', 'Dock builder in '+esc(a['name']).replace('&amp;','&amp;'), a['h']+' Custom docks, boathouses, seawalls, bulkheads and boat and jet ski lifts, planned around the property, the shoreline and your vessel.', AREA_HERO[a['slug']], 'WPT · '+a['name'].upper(), [(n,u or 'index.html') for n,u in trail])}
 <section class="sec local"><div class="wrap loc-grid"><div>{sec_h('Local waters','Building on '+esc(a['name'])+' waterfronts')}{''.join(f'<p class="speak" data-r>{esc(p)}</p>' for p in a['ctx'])}<ul class="water-l" data-r>{water}</ul></div>
 <div class="loc-side">{chart(a['slug'],'chart mini')}</div></div></section>
 <section class="sec fitsec"><div class="wrap">{sec_h('Channel markers','What we build in '+esc(a['name']))}<div class="fit-grid">{fit}</div><div class="ap-grid">{ph}</div></div></section>
@@ -90,17 +91,17 @@ def area_page(a):
 <section class="sec other-areas"><div class="wrap"><p class="kick"><span class="kdot"></span>Other ports of call</p><div class="oa">{others}<a href="areas.html">All service areas</a></div></div></section>
 {cta_band('Building in '+esc(a['name'])+'?','Send the property address and a few waterfront photos. Planning starts with the shoreline, the vessel and the way you use the water.')}'''
     title=f'Dock Builder in {a["name"]}, FL | Docks, Boathouses & Seawalls | Elite Marine'
-    desc=f'Custom docks, boathouses, seawalls, bulkheads and boat and jet ski lifts in {a["name"]}, {a["county"]}. Elite Marine Construction of NEFL, (904) 903-6809.'
+    desc=f'Docks, boathouses, seawalls, bulkheads and boat lifts in {a["name"]}' + ('' if a['county'].split()[0] in a['name'] else f', {a["county"]}') + '. Elite Marine Construction of NEFL: (904) 903-6809.'
     svc_ld={'@type':'Service','name':f'Marine construction in {a["name"]}','serviceType':'Dock and marine construction','provider':{'@id':BASE+'#business'},'areaServed':{'@type':'Place','name':a['name']+', FL'},'url':BASE+path}
-    return path, page(path,title,desc,body,cur='areas.html',lds=[svc_ld,faq_ld(a['faqs'])],og=a['photos'][0],trail=trail)
+    return path, page(path,title,desc,body,cur='areas.html',lds=[svc_ld,faq_ld(a['faqs'])],og=AREA_HERO[a['slug']],trail=trail)
 
 def guides_hub():
     trail=[('Home',''),('Guides','guides.html')]
     cards=''.join(f'<a class="gd-card" href="guides/{g["slug"]}.html" data-r style="--i:{i}">{img(g["photo"],"","(max-width:700px) 100vw, 45vw")}<span><small class="mono">{g["kick"].upper()}</small><b>{esc(g["title"])}</b><em>{esc(g["sub"])}</em></span></a>' for i,g in enumerate(GUIDES))
-    body=f'''{phero('Chart room','Waterfront planning guides','Practical guidance for planning a custom dock, pricing it in Jacksonville, evaluating shoreline protection and choosing a boat or jet ski lift. Reviewed by William Hoover.','dock-progress','WPT · CHART ROOM',[('Home','index.html'),('Guides','guides.html')])}
+    body=f'''{phero('Chart room','Waterfront planning guides','Practical guidance for planning a custom dock, pricing it in Jacksonville, evaluating shoreline protection and choosing a boat or jet ski lift. Reviewed by William Hoover.','rope-landing','WPT · CHART ROOM',[('Home','index.html'),('Guides','guides.html')])}
 <section class="sec gds"><div class="wrap">{sec_h('Good projects begin with good questions','Read before you build')}<div class="gd-grid">{cards}</div></div></section>
 {cta_band('Questions about your property?','Call William with the property location, shoreline conditions, vessel and the work you have in mind.')}'''
-    return 'guides.html', page('guides.html','Dock & Seawall Planning Guides for Jacksonville Waterfronts | Elite Marine','Planning guides from Elite Marine Construction of NEFL: dock cost in Jacksonville, planning a custom dock, seawall or bulkhead, and choosing a boat or jet ski lift.',body,cur='guides.html',og='dock-progress',trail=trail)
+    return 'guides.html', page('guides.html','Dock & Seawall Planning Guides for Jacksonville Waterfronts | Elite Marine','Planning guides from Elite Marine Construction of NEFL: dock cost in Jacksonville, planning a custom dock, seawall or bulkhead, and choosing a boat or jet ski lift.',body,cur='guides.html',og='rope-landing',trail=trail)
 
 def guide_page(g):
     path=f'guides/{g["slug"]}.html'; trail=[('Home',''),('Guides','guides.html'),(g['short'],path)]
