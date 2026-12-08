@@ -1,0 +1,556 @@
+{
+ "hero-dusk": {
+  "alt": "Covered boathouse lit at dusk with dock lights and landscape lighting",
+  "cap": "Boathouse at dusk",
+  "cat": "boathouse",
+  "w": 2000,
+  "h": 1500,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "redroof": {
+  "alt": "Covered boathouse with a red metal roof and two boats on lifts",
+  "cap": "Covered boathouse with twin lifts",
+  "cat": "boathouse",
+  "w": 2000,
+  "h": 1063,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "redroof-build": {
+  "alt": "Boathouse under construction with new roof sheathing and paver walkway",
+  "cap": "Boathouse roof going on",
+  "cat": "inprogress",
+  "w": 2000,
+  "h": 1500,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "under-lifts": {
+  "alt": "View under a boathouse roof showing boat lifts and timber framing",
+  "cap": "Under the boathouse roof",
+  "cat": "lifts",
+  "w": 1500,
+  "h": 2000,
+  "sizes": [
+   800
+  ],
+  "tw": [
+   800
+  ]
+ },
+ "roof-motor": {
+  "alt": "Boat lift motor mounted under a boathouse roof",
+  "cap": "Lift motor under the roof",
+  "cat": "lifts",
+  "w": 1500,
+  "h": 2000,
+  "sizes": [
+   800
+  ],
+  "tw": [
+   800
+  ]
+ },
+ "house-deck": {
+  "alt": "Wood deck, steps and screened porch built along a lakeside home",
+  "cap": "Deck and steps at a lake home",
+  "cat": "decks",
+  "w": 2000,
+  "h": 900,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "lake-walk": {
+  "alt": "Dock walkway with railings and steps leading out over a lake",
+  "cap": "Lake dock walkway",
+  "cat": "docks",
+  "w": 1080,
+  "h": 810,
+  "sizes": [
+   800
+  ],
+  "tw": [
+   800
+  ]
+ },
+ "lake-dock": {
+  "alt": "Long dock with boat lifts on a cypress-lined lake",
+  "cap": "Dock and lifts on the lake",
+  "cat": "docks",
+  "w": 2000,
+  "h": 1500,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "aerial": {
+  "alt": "Aerial view of a dock with a covered boathouse and an upper deck",
+  "cap": "Boathouse with an upper deck",
+  "cat": "boathouse",
+  "w": 800,
+  "h": 475,
+  "sizes": [
+   800
+  ],
+  "tw": [
+   800
+  ]
+ },
+ "pool-night": {
+  "alt": "Pool deck at night with a lit dock and boathouse across the water",
+  "cap": "Lit waterfront at night",
+  "cat": "decks",
+  "w": 2000,
+  "h": 1500,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "roof-fascia": {
+  "alt": "Boathouse roof and fascia installation with a red metal roof underside",
+  "cap": "Roof and fascia installation",
+  "cat": "inprogress",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "roof-framing": {
+  "alt": "Timber roof framing for a boathouse in progress",
+  "cap": "Boathouse roof framing",
+  "cat": "inprogress",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "covered-build": {
+  "alt": "Covered dock under construction on the water",
+  "cap": "Covered dock build",
+  "cat": "inprogress",
+  "w": 1200,
+  "h": 1600,
+  "sizes": [
+   800
+  ],
+  "tw": [
+   800
+  ]
+ },
+ "structure": {
+  "alt": "Dock and boathouse structure framing on the water",
+  "cap": "Dock and boathouse structure",
+  "cat": "inprogress",
+  "w": 1600,
+  "h": 1199,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "lakefront-bh": {
+  "alt": "Completed lakefront boathouse framed by oak branches",
+  "cap": "Lakefront boathouse",
+  "cat": "boathouse",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "bulkhead": {
+  "alt": "Residential bulkhead along a marsh shoreline",
+  "cap": "Residential bulkhead",
+  "cat": "shoreline",
+  "w": 1600,
+  "h": 1205,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "dock-lift": {
+  "alt": "Dock and boat lift system on a wide river",
+  "cap": "Dock and lift system",
+  "cat": "lifts",
+  "w": 1600,
+  "h": 880,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "covered-lift": {
+  "alt": "Covered dock with a boat lift on open water",
+  "cap": "Covered dock and boat lift",
+  "cat": "boathouse",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "dock-bh": {
+  "alt": "Long custom dock leading to a boathouse",
+  "cap": "Custom dock and boathouse",
+  "cat": "docks",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "gangway": {
+  "alt": "Boat lift and aluminum gangway under a covered dock",
+  "cap": "Boat lift and aluminum gangway",
+  "cat": "lifts",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "bh-framing": {
+  "alt": "Boathouse roof framing seen from below",
+  "cap": "Boathouse roof framing detail",
+  "cat": "inprogress",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "finished-roof": {
+  "alt": "Finished boathouse roof structure from below",
+  "cap": "Finished roof structure",
+  "cat": "boathouse",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "metal-roof": {
+  "alt": "Metal roof installation on a covered dock",
+  "cap": "Metal roof installation",
+  "cat": "inprogress",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "roof-system": {
+  "alt": "Covered dock roof system over open water",
+  "cap": "Covered dock roof system",
+  "cat": "boathouse",
+  "w": 1600,
+  "h": 1166,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "bh-detail": {
+  "alt": "Boathouse roof detail and marine carpentry",
+  "cap": "Boathouse roof detail",
+  "cat": "boathouse",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "rope-landing": {
+  "alt": "Dock landing with steps and rope rails",
+  "cap": "Dock landing with rope rails",
+  "cat": "docks",
+  "w": 1200,
+  "h": 1558,
+  "sizes": [
+   800
+  ],
+  "tw": [
+   800
+  ]
+ },
+ "gangway2": {
+  "alt": "Dockside aluminum gangway down to a floating platform",
+  "cap": "Dockside gangway",
+  "cat": "lifts",
+  "w": 1200,
+  "h": 1600,
+  "sizes": [
+   800
+  ],
+  "tw": [
+   800
+  ]
+ },
+ "dock-progress": {
+  "alt": "Dock build in progress with fresh decking",
+  "cap": "Dock build progress",
+  "cat": "inprogress",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "fb-0400": {
+  "alt": "Upper deck framing and stair opening at a Fernandina Beach home",
+  "cap": "Upper deck framing",
+  "cat": "decks",
+  "w": 1800,
+  "h": 1350,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "fb-0403": {
+  "alt": "Exterior view of a Fernandina Beach deck during construction",
+  "cap": "Exterior deck construction",
+  "cat": "decks",
+  "w": 1800,
+  "h": 1350,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "fb-0405": {
+  "alt": "New exterior stair treads between deck levels",
+  "cap": "Custom stair installation",
+  "cat": "decks",
+  "w": 1350,
+  "h": 1800,
+  "sizes": [
+   800
+  ],
+  "tw": [
+   800
+  ]
+ },
+ "fb-0407": {
+  "alt": "White railing installation around an upper deck",
+  "cap": "Railing installation",
+  "cat": "decks",
+  "w": 1800,
+  "h": 1350,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "fb-0408": {
+  "alt": "Deck boards, railing and finish work on an upper level",
+  "cap": "Decking and finish work",
+  "cat": "decks",
+  "w": 1800,
+  "h": 1350,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "fb-0419": {
+  "alt": "Completed railings and stairs across several deck levels",
+  "cap": "Deck progress across levels",
+  "cat": "decks",
+  "w": 1800,
+  "h": 1350,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "st-framing": {
+  "alt": "Framing for an exterior stair and landing",
+  "cap": "Stair framing",
+  "cat": "decks",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "st-progress": {
+  "alt": "Exterior stair construction in progress",
+  "cap": "Stair construction",
+  "cat": "decks",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "st-railing": {
+  "alt": "Black railing installation on exterior stairs",
+  "cap": "Railing installation",
+  "cat": "decks",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ },
+ "st-complete": {
+  "alt": "Completed exterior stairs with black metal railings",
+  "cap": "Completed stairs",
+  "cat": "decks",
+  "w": 1600,
+  "h": 1200,
+  "sizes": [
+   800,
+   1600
+  ],
+  "tw": [
+   800,
+   1600
+  ]
+ }
+}
